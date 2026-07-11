@@ -1,0 +1,372 @@
+{
+  "info": {
+    "_postman_id": "b10c2b85-ce15-41be-8f69-68b9f6427a68",
+    "name": "Gopals",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49666468"
+  },
+  "item": [
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/auth/send-otp",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"phoneNumber\": \"9345693903\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gochetana-apis.wegopals.com/api/auth/send-otp",
+          "protocol": "https",
+          "host": [
+            "gochetana-apis",
+            "wegopals",
+            "com"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "send-otp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/auth/verify-otp",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"phoneNumber\": \"9345693903\",\r\n   \"otp\":\"857756\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gochetana-apis.wegopals.com/api/auth/verify-otp",
+          "protocol": "https",
+          "host": [
+            "gochetana-apis",
+            "wegopals",
+            "com"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "verify-otp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/profile/setup",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5MzQ1NjkzOTAzIiwicm9sZSI6IlRFTVAiLCJwcm9maWxlQ29tcGxldGVkIjpmYWxzZSwiaWF0IjoxNzcwOTEyOTYyLCJleHAiOjE3NzA5OTkzNjJ9.2mfXl84KvvRRKJmq5ui1CXN8OOo_y6muUTAkRfuV-SUISMX94AyfbBLnPEfP8Pnl",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\": \"Pranov\",\r\n    \"username\": \"pranovraaj\",\r\n    \"gender\": \"Male\",\r\n    \"location\": \"Tamil Nadu\",\r\n    \"age\": 21,\r\n    \"district\": \"Chennai\",\r\n    \"city\": \"Anna Nagar\",\r\n    \"role\": \"VOLUNTEER\",\r\n    \"organisation\": \"Student\",\r\n    \"roleName\": \"Coordinator\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gochetana-apis.wegopals.com/api/profile/setup",
+          "protocol": "https",
+          "host": [
+            "gochetana-apis",
+            "wegopals",
+            "com"
+          ],
+          "path": [
+            "api",
+            "profile",
+            "setup"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/profile/me",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5MzQ1NjkzOTAzIiwicm9sZSI6IlRFTVAiLCJwcm9maWxlQ29tcGxldGVkIjpmYWxzZSwiaWF0IjoxNzcwOTEyOTYyLCJleHAiOjE3NzA5OTkzNjJ9.2mfXl84KvvRRKJmq5ui1CXN8OOo_y6muUTAkRfuV-SUISMX94AyfbBLnPEfP8Pnl",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://gochetana-apis.wegopals.com/api/profile/me",
+          "protocol": "https",
+          "host": [
+            "gochetana-apis",
+            "wegopals",
+            "com"
+          ],
+          "path": [
+            "api",
+            "profile",
+            "me"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/profile/basic",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5MzQ1NjkzOTAwIiwicm9sZSI6IlRFTVAiLCJwcm9maWxlQ29tcGxldGVkIjpmYWxzZSwiaWF0IjoxNzY2OTg0OTIwLCJleHAiOjE3NjcwNzEzMjB9.MqqwPvtdcdYvFwdSb9Rysm6G6ErBdiHNFaigO2QH2oJeQMdjaX5I7_5lbn46Kgqh",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"fullName\": \"Pranov\",\r\n  \"username\": \"pranov_-\",\r\n  \"age\": 21,\r\n  \"gender\": \"Male\",\r\n  \"city\": \"Chennai\",\r\n  \"district\": \"Tamil Nadu\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gochetana-apis.wegopals.com/api/profile/basic",
+          "protocol": "https",
+          "host": [
+            "gochetana-apis",
+            "wegopals",
+            "com"
+          ],
+          "path": [
+            "api",
+            "profile",
+            "basic"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/profile/email",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5MzQ1NjkzOTAwIiwicm9sZSI6IlRFTVAiLCJwcm9maWxlQ29tcGxldGVkIjpmYWxzZSwiaWF0IjoxNzY2OTg0OTIwLCJleHAiOjE3NjcwNzEzMjB9.MqqwPvtdcdYvFwdSb9Rysm6G6ErBdiHNFaigO2QH2oJeQMdjaX5I7_5lbn46Kgqh",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"varun@gmail.com\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/profile/email",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "profile",
+            "email"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/profile/mobile/request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5MzQ1NjkzOTAwIiwicm9sZSI6IlRFTVAiLCJwcm9maWxlQ29tcGxldGVkIjpmYWxzZSwiaWF0IjoxNzY2OTg0OTIwLCJleHAiOjE3NjcwNzEzMjB9.MqqwPvtdcdYvFwdSb9Rysm6G6ErBdiHNFaigO2QH2oJeQMdjaX5I7_5lbn46Kgqh",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"newPhone\": \"9876500011\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gochetana-apis.wegopals.com/api/profile/mobile/request",
+          "protocol": "https",
+          "host": [
+            "gochetana-apis",
+            "wegopals",
+            "com"
+          ],
+          "path": [
+            "api",
+            "profile",
+            "mobile",
+            "request"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://gochetana-apis.wegopals.com/api/profile/mobile/verify",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI5MzQ1NjkzOTAwIiwicm9sZSI6IlRFTVAiLCJwcm9maWxlQ29tcGxldGVkIjpmYWxzZSwiaWF0IjoxNzY2OTg0OTIwLCJleHAiOjE3NjcwNzEzMjB9.MqqwPvtdcdYvFwdSb9Rysm6G6ErBdiHNFaigO2QH2oJeQMdjaX5I7_5lbn46Kgqh",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"newPhone\": \"9876500011\",\r\n  \"otp\":\"786416\"\r\n  }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gochetana-apis.wegopals.com/api/profile/mobile/verify",
+          "protocol": "https",
+          "host": [
+            "gochetana-apis",
+            "wegopals",
+            "com"
+          ],
+          "path": [
+            "api",
+            "profile",
+            "mobile",
+            "verify"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
